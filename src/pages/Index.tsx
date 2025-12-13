@@ -60,7 +60,7 @@ const MainContent = () => {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="py-8 sm:py-12 bg-gradient-to-b from-background to-muted/30">
+        <section className="py-8 sm:py-12 bg-gradient-to-r from-[hsl(24,100%,50%)] via-white to-[hsl(120,60%,35%)]">
           <div className="container mx-auto px-4">
             <div className="text-center mb-8">
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-3 animate-fade-in">
