@@ -18,8 +18,38 @@ const Header = () => {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">G</span>
+            <div className="w-10 h-10 flex items-center justify-center">
+              <svg viewBox="0 0 100 100" className="w-10 h-10">
+                {/* Outer circle */}
+                <circle cx="50" cy="50" r="46" fill="none" stroke="hsl(217, 91%, 25%)" strokeWidth="3"/>
+                {/* 24 spokes of Ashoka Chakra */}
+                {Array.from({ length: 24 }).map((_, i) => {
+                  const angle = (i * 15 - 90) * (Math.PI / 180);
+                  const x2 = 50 + 38 * Math.cos(angle);
+                  const y2 = 50 + 38 * Math.sin(angle);
+                  return (
+                    <line
+                      key={i}
+                      x1="50"
+                      y1="50"
+                      x2={x2}
+                      y2={y2}
+                      stroke="hsl(217, 91%, 25%)"
+                      strokeWidth="2"
+                    />
+                  );
+                })}
+                {/* Center hub */}
+                <circle cx="50" cy="50" r="12" fill="hsl(217, 91%, 25%)"/>
+                {/* G letter formed by arc */}
+                <path
+                  d="M 68 50 A 18 18 0 1 0 50 68 L 50 50 L 68 50"
+                  fill="none"
+                  stroke="hsl(24, 100%, 50%)"
+                  strokeWidth="5"
+                  strokeLinecap="round"
+                />
+              </svg>
             </div>
             <div>
               <h1 className="text-xl font-bold text-foreground tracking-tight">
