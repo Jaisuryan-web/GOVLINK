@@ -39,16 +39,19 @@ const Header = () => {
                     />
                   );
                 })}
-                {/* Center hub */}
-                <circle cx="50" cy="50" r="12" fill="hsl(217, 91%, 25%)"/>
-                {/* G letter formed by arc */}
+                {/* Center hub - white background for G */}
+                <circle cx="50" cy="50" r="22" fill="white"/>
+                <circle cx="50" cy="50" r="8" fill="hsl(217, 91%, 25%)"/>
+                {/* G letter - clearer design */}
                 <path
-                  d="M 68 50 A 18 18 0 1 0 50 68 L 50 50 L 68 50"
+                  d="M 66 50 A 20 20 0 1 0 50 70"
                   fill="none"
                   stroke="hsl(24, 100%, 50%)"
-                  strokeWidth="5"
+                  strokeWidth="6"
                   strokeLinecap="round"
                 />
+                <line x1="50" y1="50" x2="66" y2="50" stroke="hsl(24, 100%, 50%)" strokeWidth="6" strokeLinecap="round"/>
+                <line x1="50" y1="50" x2="50" y2="66" stroke="hsl(24, 100%, 50%)" strokeWidth="6" strokeLinecap="round"/>
               </svg>
             </div>
             <div>
