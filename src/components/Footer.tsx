@@ -134,8 +134,7 @@ const Footer = () => {
 
         <div className="mt-8 pt-6 border-t border-border text-center">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} GovLink Hub •{' '}
-            {language === 'en' ? 'Made with ❤️ for India' : 'भारत के लिए ❤️ से बनाया गया'}
+            © {new Date().getFullYear()} GovLink Hub by JAI. All rights reserved.
           </p>
         </div>
       </div>
