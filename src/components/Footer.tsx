@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type FormEvent } from 'react';
 import { Mail, AlertCircle, ExternalLink, Shield } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -29,7 +29,7 @@ const Footer = () => {
   const [isReportOpen, setIsReportOpen] = useState(false);
   const [reportForm, setReportForm] = useState({ email: '', message: '' });
 
-  const handleReportSubmit = (e: React.FormEvent) => {
+  const handleReportSubmit = (e: FormEvent) => {
     e.preventDefault();
     toast({
       title: language === 'en' ? 'Report Submitted' : 'रिपोर्ट सबमिट की गई',

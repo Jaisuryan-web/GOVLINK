@@ -1,10 +1,10 @@
-import { useState } from 'react';
+import type { ComponentType } from 'react';
 import { ChevronDown, Receipt, IdCard, FileText, Heart, MoreHorizontal } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useLanguage } from '@/contexts/LanguageContext';
 import ServiceCard from './ServiceCard';
 
-const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
+const iconMap: Record<string, ComponentType<{ className?: string }>> = {
   Receipt,
   IdCard,
   FileText,
@@ -76,7 +76,9 @@ const CategorySection = ({ category, isExpanded, onToggle, filteredServices }: C
         <div className="overflow-hidden">
           <div className="p-4 pt-0 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {filteredServices.map((service) => (
-              <ServiceCard key={service.id} service={service} />
+              <div key={service.id}>
+                <ServiceCard service={service} />
+              </div>
             ))}
           </div>
         </div>
