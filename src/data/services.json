@@ -13,31 +13,76 @@
       "services": [
         {
           "id": "water-bill",
-          "name": { "en": "Water Bill", "hi": "पानी का बिल", "ta": "நீர் கட்டணம்", "te": "నీటి బిల్లు", "bn": "জলের বিল" },
-          "url": "https://jalshakti-ddws.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "name": {
+            "en": "Water Bill",
+            "hi": "पानी का बिल",
+            "ta": "நீர் கட்டணம்",
+            "te": "నీటి బిల్లు",
+            "bn": "জলের বিল"
+          },
+          "url": "https://tnurbanepay.tn.gov.in/LandingPage.aspx",
+          "scope": "tamil-nadu-urban",
+          "keywords": [
+            "water charges",
+            "municipal",
+            "kudineer"
+          ],
+          "mode": "portal"
         },
         {
           "id": "electricity-bill",
-          "name": { "en": "Electricity Bill", "hi": "बिजली का बिल", "ta": "மின் கட்டணம்", "te": "విద్యుత్ బిల్లు", "bn": "বিদ্যুৎ বিল" },
-          "url": "https://www.npscl.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "name": {
+            "en": "Electricity Bill",
+            "hi": "बिजली का बिल",
+            "ta": "மின் கட்டணம்",
+            "te": "విద్యుత్ బిల్లు",
+            "bn": "বিদ্যুৎ বিল"
+          },
+          "url": "https://www.tnpdcl.org/en/tnpdcl/online-services/online-sevices/",
+          "scope": "tamil-nadu",
+          "keywords": [
+            "eb",
+            "tneb",
+            "tnpdcl",
+            "tangedco",
+            "power bill"
+          ],
+          "mode": "portal"
         },
         {
           "id": "property-tax",
-          "name": { "en": "Property Tax", "hi": "संपत्ति कर", "ta": "சொத்து வரி", "te": "ఆస్తి పన్ను", "bn": "সম্পত্তি কর" },
-          "url": "https://www.india.gov.in/spotlight/property-tax",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "name": {
+            "en": "Property Tax",
+            "hi": "संपत्ति कर",
+            "ta": "சொத்து வரி",
+            "te": "ఆస్తి పన్ను",
+            "bn": "সম্পত্তি কর"
+          },
+          "url": "https://tnurbanepay.tn.gov.in/LandingPage.aspx",
+          "scope": "tamil-nadu-urban",
+          "keywords": [
+            "municipal tax",
+            "house tax"
+          ],
+          "mode": "portal"
         },
         {
           "id": "gas-connection",
-          "name": { "en": "Gas Connection", "hi": "गैस कनेक्शन", "ta": "எரிவாயு இணைப்பு", "te": "గ్యాస్ కనెక్షన్", "bn": "গ্যাস সংযোগ" },
+          "name": {
+            "en": "PM Ujjwala LPG Scheme",
+            "hi": "प्रधानमंत्री उज्ज्वला एलपीजी योजना",
+            "ta": "பிரதம மந்திரி உஜ்வலா எல்பிஜி திட்டம்",
+            "te": "ప్రధాన మంత్రి ఉజ్వల ఎల్‌పీజీ పథకం",
+            "bn": "প্রধানমন্ত্রী উজ্জ্বলা এলপিজি যোজনা"
+          },
           "url": "https://www.pmuy.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "lpg",
+            "ujjwala",
+            "pmuy"
+          ],
+          "mode": "portal"
         }
       ]
     },
@@ -54,38 +99,93 @@
       "services": [
         {
           "id": "voter-id",
-          "name": { "en": "Voter ID", "hi": "मतदाता पहचान पत्र", "ta": "வாக்காளர் அடையாள அட்டை", "te": "ఓటరు గుర్తింపు", "bn": "ভোটার আইডি" },
-          "url": "https://www.nvsp.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "name": {
+            "en": "Voter ID",
+            "hi": "मतदाता पहचान पत्र",
+            "ta": "வாக்காளர் அடையாள அட்டை",
+            "te": "ఓటరు గుర్తింపు",
+            "bn": "ভোটার আইডি"
+          },
+          "url": "https://voters.eci.gov.in/",
+          "scope": "national",
+          "keywords": [
+            "eci",
+            "electoral roll",
+            "epic",
+            "election"
+          ],
+          "mode": "portal"
         },
         {
           "id": "aadhaar-update",
-          "name": { "en": "Aadhaar Update", "hi": "आधार अपडेट", "ta": "ஆதார் புதுப்பிப்பு", "te": "ఆధార్ అప్డేట్", "bn": "আধার আপডেট" },
-          "url": "https://uidai.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "name": {
+            "en": "Aadhaar Update",
+            "hi": "आधार अपडेट",
+            "ta": "ஆதார் புதுப்பிப்பு",
+            "te": "ఆధార్ అప్డేట్",
+            "bn": "আধার আপডেট"
+          },
+          "url": "https://myaadhaar.uidai.gov.in/",
+          "scope": "national",
+          "keywords": [
+            "aadhar",
+            "adhar",
+            "uidai"
+          ],
+          "mode": "portal"
         },
         {
           "id": "driving-license",
-          "name": { "en": "Driving License", "hi": "ड्राइविंग लाइसेंस", "ta": "ஓட்டுநர் உரிமம்", "te": "డ్రైవింగ్ లైసెన్స్", "bn": "ড্রাইভিং লাইসেন্স" },
+          "name": {
+            "en": "Driving License",
+            "hi": "ड्राइविंग लाइसेंस",
+            "ta": "ஓட்டுநர் உரிமம்",
+            "te": "డ్రైవింగ్ లైసెన్స్",
+            "bn": "ড্রাইভিং লাইসেন্স"
+          },
           "url": "https://parivahan.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "dl",
+            "parivahan",
+            "licence"
+          ],
+          "mode": "portal"
         },
         {
           "id": "pan-card",
-          "name": { "en": "PAN Card", "hi": "पैन कार्ड", "ta": "பான் அட்டை", "te": "పాన్ కార్డ్", "bn": "প্যান কার্ড" },
+          "name": {
+            "en": "PAN Card",
+            "hi": "पैन कार्ड",
+            "ta": "பான் அட்டை",
+            "te": "పాన్ కార్డ్",
+            "bn": "প্যান কার্ড"
+          },
           "url": "https://www.incometax.gov.in/iec/foportal/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "pan",
+            "instant e-pan",
+            "incometax"
+          ],
+          "mode": "portal"
         },
         {
           "id": "passport",
-          "name": { "en": "Passport", "hi": "पासपोर्ट", "ta": "பாஸ்போர்ட்", "te": "పాస్‌పోర్ట్", "bn": "পাসপোর্ট" },
+          "name": {
+            "en": "Passport",
+            "hi": "पासपोर्ट",
+            "ta": "பாஸ்போர்ட்",
+            "te": "పాస్‌పోర్ట్",
+            "bn": "পাসপোর্ট"
+          },
           "url": "https://www.passportindia.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "passport seva",
+            "psk"
+          ],
+          "mode": "portal"
         }
       ]
     },
@@ -102,31 +202,71 @@
       "services": [
         {
           "id": "birth-certificate",
-          "name": { "en": "Birth Certificate", "hi": "जन्म प्रमाण पत्र", "ta": "பிறப்பு சான்றிதழ்", "te": "జనన ధృవపత్రం", "bn": "জন্ম সার্টিফিকেট" },
+          "name": {
+            "en": "Birth Certificate",
+            "hi": "जन्म प्रमाण पत्र",
+            "ta": "பிறப்பு சான்றிதழ்",
+            "te": "జనన ధృవపత్రం",
+            "bn": "জন্ম সার্টিফিকেট"
+          },
           "url": "https://crsorgi.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "local",
+          "keywords": [
+            "crs",
+            "birth registration"
+          ],
+          "mode": "portal"
         },
         {
           "id": "death-certificate",
-          "name": { "en": "Death Certificate", "hi": "मृत्यु प्रमाण पत्र", "ta": "இறப்பு சான்றிதழ்", "te": "మరణ ధృవపత్రం", "bn": "মৃত্যু সার্টিফিকেট" },
+          "name": {
+            "en": "Death Certificate",
+            "hi": "मृत्यु प्रमाण पत्र",
+            "ta": "இறப்பு சான்றிதழ்",
+            "te": "మరణ ధృవపత్రం",
+            "bn": "মৃত্যু সার্টিফিকেট"
+          },
           "url": "https://crsorgi.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "local",
+          "keywords": [
+            "crs",
+            "death registration"
+          ],
+          "mode": "portal"
         },
         {
           "id": "marriage-certificate",
-          "name": { "en": "Marriage Certificate", "hi": "विवाह प्रमाण पत्र", "ta": "திருமண சான்றிதழ்", "te": "వివాహ ధృవపత్రం", "bn": "বিবাহ সার্টিফিকেট" },
-          "url": "https://www.india.gov.in/topics/law-justice/marriage",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "name": {
+            "en": "Marriage Certificate",
+            "hi": "विवाह प्रमाण पत्र",
+            "ta": "திருமண சான்றிதழ்",
+            "te": "వివాహ ధృవపత్రం",
+            "bn": "বিবাহ সার্টিফিকেট"
+          },
+          "url": "https://www.india.gov.in/services/state",
+          "scope": "local",
+          "keywords": [
+            "wedding registration"
+          ],
+          "mode": "guidance"
         },
         {
           "id": "caste-certificate",
-          "name": { "en": "Caste Certificate", "hi": "जाति प्रमाण पत्र", "ta": "சாதி சான்றிதழ்", "te": "కులం ధృవపత్రం", "bn": "জাতি সার্টিফিকেট" },
-          "url": "https://www.india.gov.in/",
-          "state": "state-specific",
-          "lastVerified": "2024-12-10"
+          "name": {
+            "en": "Caste Certificate",
+            "hi": "जाति प्रमाण पत्र",
+            "ta": "சாதி சான்றிதழ்",
+            "te": "కులం ధృవపత్రం",
+            "bn": "জাতি সার্টিফিকেট"
+          },
+          "url": "https://www.tnesevai.tn.gov.in/citizen/",
+          "scope": "tamil-nadu",
+          "keywords": [
+            "community certificate",
+            "e-sevai",
+            "tnesevai"
+          ],
+          "mode": "portal"
         }
       ]
     },
@@ -143,31 +283,73 @@
       "services": [
         {
           "id": "ration-card",
-          "name": { "en": "Ration Card", "hi": "राशन कार्ड", "ta": "ரேஷன் கார்டு", "te": "రేషన్ కార్డ్", "bn": "রেশন কার্ড" },
+          "name": {
+            "en": "Ration Card",
+            "hi": "राशन कार्ड",
+            "ta": "ரேஷன் கார்டு",
+            "te": "రేషన్ కార్డ్",
+            "bn": "রেশন কার্ড"
+          },
           "url": "https://nfsa.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "local",
+          "keywords": [
+            "pds",
+            "food subsidy",
+            "nfsa"
+          ],
+          "mode": "guidance"
         },
         {
           "id": "pension-schemes",
-          "name": { "en": "Pension Schemes", "hi": "पेंशन योजनाएं", "ta": "ஓய்வூதிய திட்டங்கள்", "te": "పెన్షన్ పథకాలు", "bn": "পেনশন প্রকল্প" },
-          "url": "https://www.npscra.nsdl.co.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "name": {
+            "en": "National Pension System Guidance",
+            "hi": "राष्ट्रीय पेंशन प्रणाली की जानकारी",
+            "ta": "தேசிய ஓய்வூதிய முறை வழிகாட்டி",
+            "te": "జాతీయ పింఛను వ్యవస్థ మార్గదర్శనం",
+            "bn": "জাতীয় পেনশন ব্যবস্থা নির্দেশিকা"
+          },
+          "url": "https://www.pfrda.org.in/",
+          "scope": "national",
+          "keywords": [
+            "nps",
+            "pfrda",
+            "atal pension"
+          ],
+          "mode": "guidance"
         },
         {
           "id": "pm-awas-yojana",
-          "name": { "en": "PM Awas Yojana", "hi": "प्रधानमंत्री आवास योजना", "ta": "பிரதமர் வீட்டு வசதி திட்டம்", "te": "పీఎం ఆవాస్ యోజన", "bn": "প্রধানমন্ত্রী আবাস যোজনা" },
+          "name": {
+            "en": "PM Awas Yojana (Urban)",
+            "hi": "प्रधानमंत्री आवास योजना (शहरी)",
+            "ta": "பிரதம மந்திரி வீட்டு வசதித் திட்டம் (நகர்ப்புறம்)",
+            "te": "ప్రధాన మంత్రి ఆవాస్ యోజన (పట్టణ)",
+            "bn": "প্রধানমন্ত্রী আবাস যোজনা (শহর)"
+          },
           "url": "https://pmaymis.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "pmay",
+            "urban housing"
+          ],
+          "mode": "portal"
         },
         {
           "id": "ayushman-bharat",
-          "name": { "en": "Ayushman Bharat", "hi": "आयुष्मान भारत", "ta": "ஆயுஷ்மான் பாரத்", "te": "ఆయుష్మాన్ భారత్", "bn": "আয়ুষ্মান ভারত" },
+          "name": {
+            "en": "Ayushman Bharat",
+            "hi": "आयुष्मान भारत",
+            "ta": "ஆயுஷ்மான் பாரத்",
+            "te": "ఆయుష్మాన్ భారత్",
+            "bn": "আয়ুষ্মান ভারত"
+          },
           "url": "https://pmjay.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "pmjay",
+            "health card"
+          ],
+          "mode": "portal"
         }
       ]
     },
@@ -184,45 +366,107 @@
       "services": [
         {
           "id": "income-tax",
-          "name": { "en": "Income Tax e-Filing", "hi": "आयकर ई-फाइलिंग", "ta": "வருமான வரி இ-பதிவு", "te": "ఆదాయపు పన్ను ఇ-ఫైలింగ్", "bn": "আয়কর ই-ফাইলিং" },
-          "url": "https://www.incometax.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "name": {
+            "en": "Income Tax e-Filing",
+            "hi": "आयकर ई-फाइलिंग",
+            "ta": "வருமான வரி இ-பதிவு",
+            "te": "ఆదాయపు పన్ను ఇ-ఫైలింగ్",
+            "bn": "আয়কর ই-ফাইলিং"
+          },
+          "url": "https://www.incometax.gov.in/iec/foportal/",
+          "scope": "national",
+          "keywords": [
+            "itr",
+            "tax return",
+            "efiling"
+          ],
+          "mode": "portal"
         },
         {
           "id": "epf",
-          "name": { "en": "EPF / EPFO", "hi": "कर्मचारी भविष्य निधि", "ta": "ஊழியர் வருங்கால வைப்பு நிதி", "te": "ఉద్యోగి భవిష్యత్ నిధి", "bn": "কর্মচারী ভবিষ্য তহবিল" },
+          "name": {
+            "en": "EPF / EPFO",
+            "hi": "कर्मचारी भविष्य निधि",
+            "ta": "ஊழியர் வருங்கால வைப்பு நிதி",
+            "te": "ఉద్యోగి భవిష్యత్ నిధి",
+            "bn": "কর্মচারী ভবিষ্য তহবিল"
+          },
           "url": "https://www.epfindia.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "epfo",
+            "provident fund",
+            "uan"
+          ],
+          "mode": "portal"
         },
         {
           "id": "irctc",
-          "name": { "en": "Train Ticket (IRCTC)", "hi": "रेल टिकट (IRCTC)", "ta": "ரயில் டிக்கெட் (IRCTC)", "te": "రైలు టికెట్ (IRCTC)", "bn": "ট্রেন টিকিট (IRCTC)" },
+          "name": {
+            "en": "Train Ticket (IRCTC)",
+            "hi": "रेल टिकट (IRCTC)",
+            "ta": "ரயில் டிக்கெட் (IRCTC)",
+            "te": "రైలు టికెట్ (IRCTC)",
+            "bn": "ট্রেন টিকিট (IRCTC)"
+          },
           "url": "https://www.irctc.co.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "train booking",
+            "railway ticket"
+          ],
+          "mode": "portal"
         },
         {
           "id": "digilocker",
-          "name": { "en": "DigiLocker", "hi": "डिजीलॉकर", "ta": "டிஜிலாக்கர்", "te": "డిజిలాకర్", "bn": "ডিজিলকার" },
+          "name": {
+            "en": "DigiLocker",
+            "hi": "डिजीलॉकर",
+            "ta": "டிஜிலாக்கர்",
+            "te": "డిజిలాకర్",
+            "bn": "ডিজিলকার"
+          },
           "url": "https://www.digilocker.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "digital locker",
+            "documents"
+          ],
+          "mode": "portal"
         },
         {
           "id": "umang",
-          "name": { "en": "UMANG App Services", "hi": "उमंग ऐप सेवाएं", "ta": "உமங் ஆப் சேவைகள்", "te": "ఉమంగ్ యాప్ సేవలు", "bn": "উমাং অ্যাপ সেবা" },
+          "name": {
+            "en": "UMANG App Services",
+            "hi": "उमंग ऐप सेवाएं",
+            "ta": "உமங் ஆப் சேவைகள்",
+            "te": "ఉమంగ్ యాప్ సేవలు",
+            "bn": "উমাং অ্যাপ সেবা"
+          },
           "url": "https://web.umang.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "government app",
+            "service finder"
+          ],
+          "mode": "portal"
         },
         {
           "id": "gst",
-          "name": { "en": "GST Portal", "hi": "जीएसटी पोर्टल", "ta": "ஜிஎஸ்டி போர்டல்", "te": "జీఎస్‌టీ పోర్టల్", "bn": "জিএসটি পোর্টাল" },
+          "name": {
+            "en": "GST Portal",
+            "hi": "जीएसटी पोर्टल",
+            "ta": "ஜிஎஸ்டி போர்டல்",
+            "te": "జీఎస్‌టీ పోర్టల్",
+            "bn": "জিএসটি পোর্টাল"
+          },
           "url": "https://www.gst.gov.in/",
-          "state": "national",
-          "lastVerified": "2024-12-10"
+          "scope": "national",
+          "keywords": [
+            "goods and services tax",
+            "gst return"
+          ],
+          "mode": "portal"
         }
       ]
     }
@@ -233,13 +477,8 @@
       "subtitle": "Your Gateway to Government Services",
       "searchPlaceholder": "Search services...",
       "visitOfficial": "Visit Official Site",
-      "lastVerified": "Last Verified",
       "national": "National",
-      "stateSpecific": "State Specific",
-      "disclaimer": "All links verified as official government websites. Report broken links via contact form.",
       "about": "About",
-      "reportIssue": "Report Issue",
-      "sources": "Official Sources",
       "allCategories": "All Categories",
       "noResults": "No services found",
       "language": "Language"
@@ -249,13 +488,8 @@
       "subtitle": "सरकारी सेवाओं का आपका प्रवेश द्वार",
       "searchPlaceholder": "सेवाएं खोजें...",
       "visitOfficial": "आधिकारिक साइट पर जाएं",
-      "lastVerified": "अंतिम सत्यापन",
       "national": "राष्ट्रीय",
-      "stateSpecific": "राज्य विशिष्ट",
-      "disclaimer": "सभी लिंक आधिकारिक सरकारी वेबसाइटों के रूप में सत्यापित हैं। टूटी हुई लिंक की रिपोर्ट संपर्क फॉर्म के माध्यम से करें।",
       "about": "हमारे बारे में",
-      "reportIssue": "समस्या रिपोर्ट करें",
-      "sources": "आधिकारिक स्रोत",
       "allCategories": "सभी श्रेणियां",
       "noResults": "कोई सेवा नहीं मिली",
       "language": "भाषा"
@@ -265,13 +499,8 @@
       "subtitle": "அரசு சேவைகளுக்கான உங்கள் நுழைவாயில்",
       "searchPlaceholder": "சேவைகளைத் தேடுங்கள்...",
       "visitOfficial": "அதிகாரப்பூர்வ தளத்தைப் பார்வையிடவும்",
-      "lastVerified": "கடைசியாக சரிபார்க்கப்பட்டது",
       "national": "தேசிய",
-      "stateSpecific": "மாநில சார்ந்த",
-      "disclaimer": "அனைத்து இணைப்புகளும் அதிகாரப்பூர்வ அரசு வலைத்தளங்களாக சரிபார்க்கப்பட்டுள்ளன.",
       "about": "எங்களை பற்றி",
-      "reportIssue": "சிக்கலைப் புகாரளிக்கவும்",
-      "sources": "அதிகாரப்பூர்வ ஆதாரங்கள்",
       "allCategories": "அனைத்து வகைகள்",
       "noResults": "சேவைகள் இல்லை",
       "language": "மொழி"
@@ -281,13 +510,8 @@
       "subtitle": "ప్రభుత్వ సేవలకు మీ గేట్‌వే",
       "searchPlaceholder": "సేవలు శోధించండి...",
       "visitOfficial": "అధికారిక సైట్‌ను సందర్శించండి",
-      "lastVerified": "చివరిగా ధృవీకరించబడింది",
       "national": "జాతీయ",
-      "stateSpecific": "రాష్ట్ర నిర్దిష్ట",
-      "disclaimer": "అన్ని లింక్‌లు అధికారిక ప్రభుత్వ వెబ్‌సైట్‌లుగా ధృవీకరించబడ్డాయి.",
       "about": "మా గురించి",
-      "reportIssue": "సమస్యను నివేదించండి",
-      "sources": "అధికారిక మూలాలు",
       "allCategories": "అన్ని వర్గాలు",
       "noResults": "సేవలు కనుగొనబడలేదు",
       "language": "భాష"
@@ -297,13 +521,8 @@
       "subtitle": "সরকারি সেবার আপনার প্রবেশদ্বার",
       "searchPlaceholder": "সেবা খুঁজুন...",
       "visitOfficial": "অফিসিয়াল সাইটে যান",
-      "lastVerified": "সর্বশেষ যাচাই",
       "national": "জাতীয়",
-      "stateSpecific": "রাজ্য নির্দিষ্ট",
-      "disclaimer": "সমস্ত লিঙ্ক অফিসিয়াল সরকারি ওয়েবসাইট হিসাবে যাচাই করা হয়েছে।",
       "about": "আমাদের সম্পর্কে",
-      "reportIssue": "সমস্যা রিপোর্ট করুন",
-      "sources": "অফিসিয়াল সূত্র",
       "allCategories": "সকল বিভাগ",
       "noResults": "কোন সেবা পাওয়া যায়নি",
       "language": "ভাষা"

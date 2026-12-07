@@ -1,0 +1,28 @@
+name: Broken or incorrect service link
+description: Report a stale service link or incorrect coverage in GovLink Hub.
+title: "[Link]: "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Do not share Aadhaar numbers, passwords, OTPs, account numbers, billing references, screenshots with personal data, or private URLs.
+  - type: input
+    id: service
+    attributes:
+      label: Service name and region
+      placeholder: Water Bill, Tamil Nadu
+    validations:
+      required: true
+  - type: input
+    id: listed-url
+    attributes:
+      label: Current public link
+      description: Copy the public destination shown in GovLink, not a link from your signed-in session.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What needs to change?
+      description: A link to an official authority's public instructions is helpful. No personal data.
+    validations:
+      required: true

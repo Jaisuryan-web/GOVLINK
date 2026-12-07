@@ -1,19 +1,14 @@
 {
   "name": "GovLink Hub",
   "short_name": "GovLink",
-  "description": "Your Gateway to Indian Government Services",
+  "description": "Independent Indian government services directory",
+  "id": "/",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#f5f7fa",
-  "theme_color": "#1e3a5f",
-  "orientation": "portrait-primary",
+  "theme_color": "#123457",
+  "background_color": "#f4f7fa",
   "icons": [
-    {
-      "src": "/favicon.ico",
-      "sizes": "64x64",
-      "type": "image/x-icon"
-    }
-  ],
-  "categories": ["government", "utilities", "productivity"],
-  "lang": "en-IN"
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
 }
