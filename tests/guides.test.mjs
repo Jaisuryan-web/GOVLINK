@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {panGuide} from '../src/lib/guides.ts';import {assess} from '../src/lib/safecheck.ts';
+test('PAN correction yields five steps in English and Tamil',()=>{assert.equal(panGuide('how to apply for a pan card updation').split('\n').length,5);assert.match(panGuide('பான் கார்டை எப்படி புதுப்பிப்பது'),/வருமான/);assert.equal(panGuide('ration card'),null)});
+test('Tamil Nadu portal and deceptive suffix',()=>{assert.equal(assess('https://www.tn.gov.in/',[]).status,'Recognized catalogue hostname');assert.notEqual(assess('https://www.tn.gov.in.evil.test/',[]).status,'Recognized catalogue hostname');assert.equal(assess('https://other.gov.in/',[]).status,'Government namespace (portal not reviewed)')});

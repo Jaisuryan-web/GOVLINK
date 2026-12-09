@@ -1,4 +1,4 @@
-# GovLink Hub
+# GOVLINK
 
 An independent, multilingual directory that helps people find official Indian government service portals. GovLink does not collect Aadhaar, OTPs or payment details, handle applications, or represent a government body.
 
@@ -33,3 +33,6 @@ Netlify is configured to build with Node 24 and publish only `dist/`. Use a depl
 Read the [deployment checklist](docs/DEPLOYMENT.md), the [directory maintenance guide](docs/DIRECTORY.md), and the [security policy](SECURITY.md) before releasing.
 
 Created by Jai.
+
+## V2 preview
+See [V2 scope and setup](docs/V2.md). The citizen desk adds preparation guidance, local SafeCheck and catalogue-based assistance. Live AI is opt-in and disabled by default.

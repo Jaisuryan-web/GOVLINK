@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowUpRight, Bookmark, Landmark, ShieldCheck } from 'lucide-react';
+import Tools from './Tools';
 import data from './data/services.json';
 import { filterDirectory, languageCodes, officialURL, parseLanguage, parseSaved, type Language, type Region } from './lib/catalog';
 import { languageNames, translations } from './lib/locale';
@@ -21,6 +22,7 @@ function writeLocal(key: string, value: string) {
 export default function App() {
   const [language, setLanguage] = useState<Language>(() => parseLanguage(readLocal(LANGUAGE_KEY)));
   const [saved, setSaved] = useState(() => new Set(parseSaved(readLocal(SAVED_KEY), catalogIds)));
+  const [selected, setSelected] = useState('passport');
   const [query, setQuery] = useState('');
   const [region, setRegion] = useState<Region>('all');
   const [categoryId, setCategoryId] = useState('');
@@ -51,8 +53,8 @@ export default function App() {
       <a className="skip" href="#directory">{t.skip}</a>
       <header className="top">
         <div className="wrap bar">
-          <div className="brand"><Landmark aria-hidden="true"/><div><strong>GovLink Hub</strong><small>{t.independent}</small></div></div>
-          <label className="language">{ui.language}
+          <div className="brand"><Landmark aria-hidden="true"/><div><strong>GOVLINK</strong><small>{t.independent}</small></div></div>
+          <nav className="main-nav" aria-label="Main navigation"><a href="#directory">Explore services</a><a href="#citizen-tools">Citizen tools</a></nav><label className="language">{ui.language}
             <select value={language} onChange={(event) => setLanguage(parseLanguage(event.target.value))}>
               {languageCodes.map((code) => <option key={code} value={code} lang={code}>{languageNames[code]}</option>)}
             </select>
@@ -64,6 +66,7 @@ export default function App() {
           <div className="wrap">
             <p className="eyebrow">{t.independent}</p>
             <h1>{t.hero}</h1>
+            <div className="hero-actions"><a className="hero-action" href="#directory">Explore services</a><a className="hero-action alternate" href="#citizen-tools">Citizen tools ↓</a></div>
             <p className="search-help" id="search-help">{t.searchHelp}</p>
             <div className="safety"><ShieldCheck aria-hidden="true"/><p>{t.safety}</p></div>
           </div>
@@ -122,6 +125,7 @@ export default function App() {
                       </div>
                       <p className="region">{scopeLabel(service.scope)}</p>
                       {hint && <p className="hint">{hint}</p>}
+                      <a className="guide-link" href="#citizen-tools" onClick={() => setSelected(service.id)}>Preparation guide</a>
                       <a className="portal" href={destination.href} target="_blank" rel="noopener noreferrer">
                         <span><strong>{service.mode === 'guidance' ? t.guidance : t.portal}<span className="sr-only">: {name} ({t.newTab})</span></strong>
                           <span lang="en" className="hostname">{destination.hostname}</span></span>
@@ -134,6 +138,7 @@ export default function App() {
             </section>
           ))}
         </section>
+        <Tools language={language} selected={selected} setSelected={setSelected}/>
       </main>
       <footer>
         <div className="wrap footer-inner">
