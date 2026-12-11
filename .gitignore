@@ -26,3 +26,7 @@ dist-ssr
 # Browser test outputs
 /playwright-report/
 /test-results/
+
+.env
+.env.*
+!.env.example

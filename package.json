@@ -1,7 +1,7 @@
 {
   "name": "govlink-hub",
   "private": true,
-  "version": "2.0.0-preview.2",
+  "version": "2.0.0-rc.4",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -11,7 +11,8 @@
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "check": "npm run lint && npm test && npm run build",
     "audit:deps": "npm audit --audit-level=high",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "dev:api": "node --env-file=.env scripts/dev-api.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.462.0",

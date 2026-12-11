@@ -1,0 +1,2 @@
+# Preview 4
+Regression fix: structured Gemini response, deterministic PAN fallback, source IDs and answer mode. PAN name correction provider guidance cross-checked against https://www.incometax.gov.in/iec/foportal/help/e-filing-link-aadhaar-faq on 2026-12-09. Existing general preparation steps are not a verified document or fee list. Full RAG, eligibility, voice, durable rate limiting and production testing remain pending. No new dependencies.

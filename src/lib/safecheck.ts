@@ -12,7 +12,7 @@ export function assess(raw: string, destinations: string[]) {
     const hosts = destinations.map(x => officialURL(x)?.hostname).filter(Boolean);
     const known = hosts.includes(u.hostname) || ['www.tn.gov.in', 'tn.gov.in'].includes(u.hostname);
     const government = /(?:^|\.)gov\.in$/i.test(u.hostname);
-    if (!known && hosts.some(h => h && u.hostname.includes(h))) flags.push('Recognized hostname appears inside a different domain.');
+    if (!known && (hosts.some(h => h && u.hostname.includes(h)) || /gov\.in\./i.test(u.hostname))) flags.push('Recognized hostname appears inside a different domain.');
     return { status: flags.length ? 'Suspicious indicators' : known ? 'Recognized catalogue hostname' : government ? 'Government namespace (portal not reviewed)' : 'Unrecognized hostname', flags, host: u.hostname };
   } catch { return { status: 'Invalid URL', flags: ['URL could not be parsed.'], host: '' }; }
 }

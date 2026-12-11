@@ -12,6 +12,6 @@ const headers = Object.fromEntries(
 );
 export default defineConfig({
   plugins: [react()],
-  server: { host: '127.0.0.1', port: 5173, strictPort: true },
+  server: { host: '127.0.0.1', port: 5173, strictPort: true, proxy: { "/.netlify/functions/transcribe": "http://127.0.0.1:8787", "/.netlify/functions/assistant": "http://127.0.0.1:8787" } },
   preview: { host: '127.0.0.1', port: 4173, strictPort: true, headers },
 });

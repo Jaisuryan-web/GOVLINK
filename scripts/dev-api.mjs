@@ -1,0 +1,4 @@
+import {createServer} from 'node:http';
+import {handler} from '../netlify/functions/assistant.mjs';
+import {handler as transcribe} from '../netlify/functions/transcribe.mjs';
+createServer(async(req,res)=>{if(!['/.netlify/functions/assistant','/.netlify/functions/transcribe'].includes(req.url)){res.writeHead(404).end();return;}let body='';try{for await(const chunk of req){body+=chunk;if(body.length>(req.url.endsWith('/transcribe')?1400000:3000)){res.writeHead(413).end();return;}}const result=await (req.url.endsWith('/transcribe')?transcribe:handler)({httpMethod:req.method,headers:req.headers,body});res.writeHead(result.statusCode,result.headers).end(result.body);}catch{if(!res.headersSent)res.writeHead(500).end();}}).listen(8787,'127.0.0.1',()=>console.log('GOVLINK API listening on 127.0.0.1:8787'));

@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {handler} from '../netlify/functions/transcribe.mjs';
+const event=(p)=>({httpMethod:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(p)});
+test('voice rejects unsupported format',async()=>assert.equal((await handler(event({mime:'text/plain',audio:'AAAA'}))).statusCode,400));
+test('voice rejects malformed base64',async()=>assert.equal((await handler(event({mime:'audio/webm',audio:'!'}))).statusCode,400));
+test('voice rejects GET',async()=>assert.equal((await handler({httpMethod:'GET'})).statusCode,405));
+test('voice rejects oversized body',async()=>assert.equal((await handler({...event({}),body:'a'.repeat(1400001)})).statusCode,413));
+test('voice rejects forged container',async()=>assert.equal((await handler(event({mime:'audio/webm',audio:'AAAA'}))).statusCode,400));
+test('voice sends multipart without language hint and normalizes Tamil',async()=>{const old=globalThis.fetch;const keys=['GROQ_API_KEY','GOVLINK_AI_ENABLED','VOICE_PROVIDER'];const saved=keys.map(k=>process.env[k]);Object.assign(process.env,{GROQ_API_KEY:'mock',GOVLINK_AI_ENABLED:'1',VOICE_PROVIDER:'groq'});try{globalThis.fetch=async(url,options)=>{assert.match(url,/audio\/transcriptions$/);assert.equal(options.body.get('language'),null);assert.equal(options.body.get('model'),'whisper-large-v3-turbo');return {ok:true,json:async()=>({text:'வணக்கம்',language:'tamil'})}};const r=await handler(event({mime:'audio/webm',audio:Buffer.from([26,69,223,163,0]).toString('base64')}));assert.equal(r.statusCode,200);assert.equal(JSON.parse(r.body).language,'ta');}finally{globalThis.fetch=old;keys.forEach((k,i)=>saved[i]===undefined?delete process.env[k]:process.env[k]=saved[i]);}});
